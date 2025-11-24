@@ -1,0 +1,5 @@
+google-generativeai
+pdfplumber
+argparse
+sqlalchemy
+pytest

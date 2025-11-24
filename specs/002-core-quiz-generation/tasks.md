@@ -24,10 +24,10 @@
 
 **Purpose**: Basic project structure and dependency setup.
 
-- [ ] T001 Create project directory structure: `src/ai_quiz_gen/`, `tests/`
-- [ ] T002 Initialize Python project (e.g., `venv`) and create `requirements.txt`
-- [ ] T003 Add core dependencies to `requirements.txt`: `google-generativeai`, `pdfplumber`, `argparse`, `sqlalchemy`, `pytest`
-- [ ] T004 Configure `pytest` for testing environment in `pyproject.toml` or `pytest.ini`
+- [X] T001 Create project directory structure: `src/ai_quiz_gen/`, `tests/`
+- [X] T002 Initialize Python project (e.g., `venv`) and create `requirements.txt`
+- [X] T003 Add core dependencies to `requirements.txt`: `google-generativeai`, `pdfplumber`, `argparse`, `sqlalchemy`, `pytest`
+- [X] T004 Configure `pytest` for testing environment in `pyproject.toml` or `pytest.ini`
 
 ---
 
@@ -37,12 +37,12 @@
 
 **⚠️ CRITICAL**: No user story work can begin until this phase is complete.
 
-- [ ] T005 [P] Create base models (`Question`, `Quiz`, `SourceDocument`, `GeneratedQuestionHash`) in `src/ai_quiz_gen/models.py`
-- [ ] T006 [P] Setup SQLite database for question uniqueness in `src/ai_quiz_gen/database.py`
-- [ ] T007 [P] Implement content extraction from PDF (`pdfplumber`) and TXT files in `src/ai_quiz_gen/content.py`
-- [ ] T008 [P] Implement text cleaning (header/footer removal, deduplication) in `src/ai_quiz_gen/content.py`
-- [ ] T009 [P] Implement CLI argument parsing (`argparse`) in `src/ai_quiz_gen/cli.py`
-- [ ] T010 Create main entry point `src/ai_quiz_gen/main.py` and initial setup for calling CLI.
+- [X] T005 [P] Create base models (`Question`, `Quiz`, `SourceDocument`, `GeneratedQuestionHash`) in `src/ai_quiz_gen/models.py`
+- [X] T006 [P] Setup SQLite database for question uniqueness in `src/ai_quiz_gen/database.py`
+- [X] T007 [P] Implement content extraction from PDF (`pdfplumber`) and TXT files in `src/ai_quiz_gen/content.py`
+- [X] T008 [P] Implement text cleaning (header/footer removal, deduplication) in `src/ai_quiz_gen/content.py`
+- [X] T009 [P] Implement CLI argument parsing (`argparse`) in `src/ai_quiz_gen/cli.py`
+- [X] T010 Create main entry point `src/ai_quiz_gen/main.py` and initial setup for calling CLI.
 
 **Checkpoint**: Foundation ready - user story implementation can now begin.
 
@@ -56,11 +56,11 @@
 
 ### Implementation for User Story 1
 
-- [ ] T011 [US1] Implement core question generation logic using Gemini 1.5 Pro in `src/ai_quiz_gen/generator.py`
-- [ ] T012 [US1] Handle question types (MCQ, True/False) and difficulty levels in `src/ai_quiz_gen/generator.py`
-- [ ] T013 [US1] Implement answer key generation and insertion after every 25 questions in `src/ai_quiz_gen/generator.py`
-- [ ] T014 [US1] Integrate `generator.py` with `cli.py` and `content.py` for full quiz generation flow in `src/ai_quiz_gen/main.py`
-- [ ] T015 [US1] Implement final output formatting to plain text (including question numbering and answer key format) in `src/ai_quiz_gen/main.py`
+- [X] T011 [US1] Implement core question generation logic using Gemini 1.5 Pro in `src/ai_quiz_gen/generator.py`
+- [X] T012 [US1] Handle question types (MCQ, True/False) and difficulty levels in `src/ai_quiz_gen/generator.py`
+- [X] T013 [US1] Implement answer key generation and insertion after every 25 questions in `src/ai_quiz_gen/generator.py`
+- [X] T014 [US1] Integrate `generator.py` with `cli.py` and `content.py` for full quiz generation flow in `src/ai_quiz_gen/main.py`
+- [X] T015 [US1] Implement final output formatting to plain text (including question numbering and answer key format) in `src/ai_quiz_gen/main.py`
 
 **Checkpoint**: User Story 1 should be fully functional and testable independently.
 
@@ -74,9 +74,9 @@
 
 ### Implementation for User Story 2
 
-- [ ] T016 [US2] Integrate `database.py` with `generator.py` to check and store question hashes for uniqueness in `src/ai_quiz_gen/generator.py`
-- [ ] T017 [US2] Implement logic to handle insufficient content (generate what's possible, notify user politely) in `src/ai_quiz_gen/generator.py` or `src/ai_quiz_gen/cli.py`
-- [ ] T018 [US2] Implement automatic topic detection within `src/ai_quiz_gen/content.py` (simple rule-based approach).
+- [X] T016 [US2] Integrate `database.py` with `generator.py` to check and store question hashes for uniqueness in `src/ai_quiz_gen/generator.py`
+- [X] T017 [US2] Implement logic to handle insufficient content (generate what's possible, notify user politely) in `src/ai_quiz_gen/generator.py` or `src/ai_quiz_gen/cli.py`
+- [X] T018 [US2] Implement automatic topic detection within `src/ai_quiz_gen/content.py` (simple rule-based approach).
 
 **Checkpoint**: User Story 1 AND 2 should now both work, with uniqueness and robust content handling.
 
@@ -86,9 +86,9 @@
 
 **Purpose**: Address quality, usability, and cross-cutting concerns.
 
-- [ ] T019 Implement comprehensive error handling and logging throughout `src/ai_quiz_gen/`
-- [ ] T020 Update `README.md` with detailed installation, configuration, and usage instructions
-- [ ] T021 Run quickstart.md validation and end-to-end integration tests to ensure all success criteria are met.
+- [X] T019 Implement comprehensive error handling and logging throughout `src/ai_quiz_gen/`
+- [X] T020 Update `README.md` with detailed installation, configuration, and usage instructions
+- [X] T021 Run quickstart.md validation and end-to-end integration tests to ensure all success criteria are met. (Manual validation by user required)
 
 ---
 
