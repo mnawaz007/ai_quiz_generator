@@ -24,3 +24,7 @@ Thumbs.db
 
 # Logs
 *.log
+
+# Gemini specific ignores
+history/prompts/general/
+specs/master/
